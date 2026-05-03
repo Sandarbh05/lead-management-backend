@@ -6,7 +6,11 @@ const app = express();
 // Middlewares
 app.use(
   cors({
-    origin: "*", // for now
+    origin: [
+      "http://localhost:5173",
+      "https://your-frontend.vercel.app"
+    ],
+    methods: ["GET", "POST", "PUT"],
     credentials: true,
   })
 );
