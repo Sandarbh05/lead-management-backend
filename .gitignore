@@ -9,7 +9,7 @@ pnpm-debug.log*
 .env
 .env.*
 !.env.example
-
+x
 # Logs
 logs/
 *.log

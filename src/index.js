@@ -9,5 +9,5 @@ connectDB()
     })
 })
 .catch((err)=>{
-    // console.log("MONGODB Connection failed: ", err);   
+    console.log("MONGODB Connection failed: ", err);   
 })
