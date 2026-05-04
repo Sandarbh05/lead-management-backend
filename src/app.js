@@ -8,7 +8,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://lead-management-frontend-bzkb.vercel.app/"
+      "https://lead-management-frontend-bzkb.vercel.app"
     ],
     methods: ["GET", "POST", "PUT"],
     credentials: true,
