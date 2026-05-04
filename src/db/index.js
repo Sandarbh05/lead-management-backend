@@ -1,6 +1,6 @@
     import mongoose from "mongoose"
     import { DB_NAME } from "../constants.js"
-    // mongodb+srv://<db_username>:<db_password>@cluster0.smkbqto.mongodb.net/
+
     const connectDB = async () => {
         try {
             console.log(process.env.MONGODB_URI)
